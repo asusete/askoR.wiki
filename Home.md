@@ -1,4 +1,4 @@
-Welcome to the "wiki" section, you will find a "User Guide" and a table listing the askoR parameters.
+Welcome to the **Wiki Section**, you will find a **User Guide** and a table listing the **askoR parameters**.
 
 - [User Guide:](https://github.com/asusete/askoR/wiki/Pipeline-askoR---User-Guide)
   * [Abstract](https://github.com/asusete/askoR/wiki/Pipeline-askoR---User-Guide)
