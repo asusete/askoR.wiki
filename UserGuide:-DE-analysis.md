@@ -30,6 +30,7 @@ Once our parameters are defined, we can start the analysis.
 ```r
 # run differential expression analysis
 resDEG<-DEanalysis(asko_norm, data, asko_data, parameters)
+
 ## 
 ## AC1<AC2 AC1=AC2 AC1>AC2 
 ##    1747    8358     886
