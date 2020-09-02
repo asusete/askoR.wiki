@@ -8,9 +8,8 @@ _INRAE Centre Bretagne - Normandie, UMR 1349 iGEPP_
 Several steps are performed: data filters (cpm method), normalize this filtered data, look at the correlation of our data, run differential expression analysis, compare contrast, GO enrichment and co-expression.
 <br/><br/>
 
-Table of contents
-
-- [Input files description](#UserGuide_FilesDescriptions)
+**Table of contents:**
+- [Input files description](https://github.com/asusete/askoR/wiki/UserGuide_FilesDescriptions)
 - [Initialize and load data]( )
 - [Filtering data]( )
 - [Normalize data]( )
