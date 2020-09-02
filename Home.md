@@ -9,7 +9,7 @@ Several steps are performed: data filters (cpm method), normalize this filtered 
 <br/><br/>
 
 **Table of contents:**
-- [Input files description](https://github.com/asusete/askoR/wiki/UserGuide_FilesDescriptions)
+- [Input files description](https://github.com/asusete/askoR/wiki/User-Guide-AskoR)
 - [Initialize and load data]( )
 - [Filtering data]( )
 - [Normalize data]( )
