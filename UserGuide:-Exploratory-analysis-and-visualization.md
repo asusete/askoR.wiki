@@ -49,6 +49,7 @@ Normalized data is saved in a structure called here : **asko_norm**. In the fold
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_heatmap_CPMcounts_per_sample.png" alt="heatmap1" width="400px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_heatmap_meanCounts_per_condi.png" alt="heatmap2" width="400px"/>
 <br/><br/>
+
 ## Correlation
 From the filtered and normalized data, we can re-correlate the correlation between our samples.
 ```r
