@@ -1,4 +1,3 @@
-# Pipeline askoR - User Guide
 Fabrice Legeai, Kevin Gazengel, Susete Alves C.<br/>
 _INRAE Centre Bretagne - Normandie, UMR 1349 iGEPP_
 <br/><br/>
