@@ -77,7 +77,92 @@ data<-loadData(parameters)
 ## BC2        0
 ## BC3        -
 ```
-You can see that two folders have been created in DEG_test:
-  
+You can see that two folders have been created in DEG_test:  
  - **images:** You can see that two folders have been created in DEG_test.
  - **Askomics:** will contain the results of the differential analysis for each contract. All these files are in a format readable by askomics. 
+Then the samples and conditions that have been loaded are displayed. These have been loaded into a structure called **"data"**. Some commands to display your data:
+```r
+# Displays all samples recorded
+data$samples  
+##       condition genotype treatment       color
+## AC1R1       AC1        A        C1 darkorchid2
+## AC1R2       AC1        A        C1 darkorchid2
+## AC1R3       AC1        A        C1 darkorchid2
+## BC1R1       BC1        B        C1 saddlebrown
+## BC1R2       BC1        B        C1 saddlebrown
+## BC1R3       BC1        B        C1 saddlebrown
+## AC2R1       AC2        A        C2  indianred3
+## AC2R2       AC2        A        C2  indianred3
+## AC2R3       AC2        A        C2  indianred3
+## BC2R1       BC2        B        C2      khaki2
+## BC2R2       BC2        B        C2      khaki2
+## BC2R3       BC2        B        C2      khaki2
+## AC3R1       AC3        A        C3  palegreen4
+## AC3R3       AC3        A        C3  palegreen4
+## BC3R1       BC3        B        C3  steelblue3
+## BC3R2       BC3        B        C3  steelblue3
+
+# Displays all contrast recorded
+data$contrast 
+##     AC1vsAC2 AC1vsAC3 AC2vsAC3 BC1vsBC2 BC1vsBC3 BC2vsBC3 AC1vsBC1 AC2vsBC2
+## AC1        1        1        0        0        0        0        1        0
+## AC2       -1        0        1        0        0        0        0        1
+## AC3        0       -1       -1        0        0        0        0        0
+## BC1        0        0        0        1        1        0       -1        0
+## BC2        0        0        0       -1        0        1        0       -1
+## BC3        0        0        0        0       -1       -1        0        0
+##     AC3vsBC3
+## AC1        0
+## AC2        0
+## AC3        1
+## BC1        0
+## BC2        0
+## BC3       -1
+
+# Displays design experiment
+data$design
+##       AC1 AC2 AC3 BC1 BC2 BC3
+## AC1R1   1   0   0   0   0   0
+## AC1R2   1   0   0   0   0   0
+## AC1R3   1   0   0   0   0   0
+## BC1R1   0   0   0   1   0   0
+## BC1R2   0   0   0   1   0   0
+## BC1R3   0   0   0   1   0   0
+## AC2R1   0   1   0   0   0   0
+## AC2R2   0   1   0   0   0   0
+## AC2R3   0   1   0   0   0   0
+## BC2R1   0   0   0   0   1   0
+## BC2R2   0   0   0   0   1   0
+## BC2R3   0   0   0   0   1   0
+## AC3R1   0   0   1   0   0   0
+## AC3R3   0   0   1   0   0   0
+## BC3R1   0   0   0   0   0   1
+## BC3R2   0   0   0   0   0   1
+## attr(,"assign")
+## [1] 1 1 1 1 1 1
+## attr(,"contrasts")
+## attr(,"contrasts")$Group
+## [1] "contr.treatment";
+
+# Displays the first 5 lines and 8 columns of counts table.
+data$dge$counts[1:5,1:8] 
+##             AC1R1  AC1R2 AC1R3 BC1R1 BC1R2 BC1R3 AC2R1 AC2R2
+## Gene_000001   0.0   1.00   0.0   0.0   0.0     1   1.0   0.0
+## Gene_000002  43.5  25.33  31.5  27.5  29.5    29  34.5  32.5
+## Gene_000003   8.0   4.00   5.0  30.0  16.0    13  20.0  26.0
+## Gene_000004 781.0 412.00 626.0 558.0 538.0   346 519.0 370.0
+## Gene_000005  16.0   7.00  13.0   9.0   8.0     6  10.0  10.0
+
+# Total number of genes:
+dim(data$dge$counts)[1]
+## [1] 12811
+
+# Total number of samples:
+dim(data$dge$counts)[2]
+## [1] 16
+```
+
+The next step is to generate the files describing your experiences for Askomics. Even if you don't plan to use Askomics, this command is **mandatory** because it generates a data structure **"asko_data"** that will be used in the further analysis.
+```r
+asko_data<-asko3c(data, parameters)
+```
