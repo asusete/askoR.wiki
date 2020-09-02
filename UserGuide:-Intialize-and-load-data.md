@@ -1,4 +1,3 @@
-## Initialize and load data
 Now that we have our input files, look at the script, you should have these first lines:
 ```r
 # Path to askoR file 
