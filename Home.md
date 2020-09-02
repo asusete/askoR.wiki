@@ -10,4 +10,4 @@ Welcome to the "wiki" section, you will find a "User Guide" and a table listing 
   * [GO Enrichment Analysis](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis)
   * [Co-expression and clustering](https://github.com/asusete/askoR/wiki/UserGuide:-Co-expression-and-clustering)
 
-- Parameters table
+- [Parameters table](https://github.com/asusete/askoR/wiki/Pipeline-askoR:-Parameters-Table)
