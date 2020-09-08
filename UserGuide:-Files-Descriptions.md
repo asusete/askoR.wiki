@@ -12,7 +12,7 @@ You'll find a test set in the **inst/extdata/input** folder. It'll be used for t
 
 ### Count files
 #### Sample count files
-You have a count file **per sample**, they can be in text or csv format. In this case, you will have to fill in the **Samples** file with the path and name of the **count files** for each sample in a _**"file"**_ column. This one can contain several columns according to the counting tools used, you will have to inform the following parameters:
+You have one count file **per sample**, they can be in text or csv format. In this case, you will have to fill in the **Samples** file with the path and name of the **count files** for each sample in a _**"file"**_ column. This one can contain several columns according to the counting tools used, you will have to inform the following parameters:
 
   - ```parameters$col_genes``` &nbsp; column number with GeneId (default **1**)
   - ```parameters$col_counts``` &nbsp; column number with count (default **7**)
