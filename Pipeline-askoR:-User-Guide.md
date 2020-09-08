@@ -1,4 +1,4 @@
-Fabrice Legeai, Kevin Gazengel, Susete Alves C.<br/>
+Susete Alves C., Kevin Gazengel, Fabrice Legeai<br/>
 _INRAE Centre Bretagne - Normandie, UMR 1349 iGEPP_
 <br/><br/>
 
