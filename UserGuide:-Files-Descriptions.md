@@ -43,7 +43,7 @@ In this example column 7 contains the counts and the gene identifiers are in the
 #### Counts matrix file
 It is also possible to have a table, **tabulated file**, grouping the counts for each gene in each sample, in text or csv format. The **Samples** file should not contain a **file** column, you will have to fill in the name of the count file: ```parameters$fileofcount```.
 <br/><br/>
-Example of a count matrix, the column separator is a tabulation:
+Example of a counts matrix, the column separator is a tabulation:
 
 | Geneid | AC1R1 | AC1R2 | AC1R3 | BC1R1 | BC1R2 | BC1R3 | **...** |
 |:-|-:|-:|-:|-:|-:|-:|:-:|
@@ -58,7 +58,7 @@ Example of a count matrix, the column separator is a tabulation:
 ### Samples file
 This **tabulated file** describes the design of experiments. The first and second columns are mandatory and are named **"sample"** and **"condition"**. You may have several other columns. The contents of the condition column will be the same as in the **Contrast** file.
 <br/><br/>
-The column **"color"** is optional, it allows to predefined the color of the sample in the graphs. If it is absent askoR will assign colors itself. The column **"file"** is mandatory if you have samples counts files. In the example below, these files are grouped in a _"counts"_ folder. You do not need to specify the name of the **"input"** folder (i.e. input/counts/AC1R1_counts.txt) since, by default, it will search for it. 
+The column **"color"** is optional, it allows to predefined the color of the sample in the graphs. If it is absent, askoR will assign colors itself. The column **"file"** is mandatory if you have samples counts files. In the example below, these files are grouped in a _"counts"_ folder. You do not need to specify the name of the **"input"** folder (i.e. input/counts/AC1R1_counts.txt) since, by default, it will search for it. 
 <br/><br/>
 Don't forget to fill in the name of your Samples file: ```parameters$sample_file```, no need to specify the "input" folder.
 <br/><br/>
