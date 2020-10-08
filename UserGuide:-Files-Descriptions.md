@@ -12,7 +12,7 @@ You'll find a test set in the **inst/extdata/input** folder. It'll be used for t
 
 ### Count files
 #### Sample count files
-You have one count file **per sample**, they can be in text or csv format. In this case, you will have to fill in the **Samples** file with the path and name of the **count files** for each sample in a _**"file"**_ column. This one can contain several columns according to the counting tools used, you will have to inform the following parameters:
+You have one count file **per sample**, they can be in text or csv format. In this case, you will have to enter the **Samples** file with the path and name of the **count files** for each sample in a _**"file"**_ column. This one can contain several columns according to the counting tools used, you will have to inform the following parameters:
 
   - ```parameters$col_genes``` &nbsp; column number with GeneId (default **1**)
   - ```parameters$col_counts``` &nbsp; column number with count (default **7**)
@@ -41,7 +41,7 @@ parameters$sep="\t"
 In this example column 7 contains the counts and the gene identifiers are in the first column, it's a tabulate file so the column separator is `<TAB>` encoded "\\t".
 
 #### Counts matrix file
-It is also possible to have a table, **tabulated file**, grouping the counts for each gene in each sample, in text or csv format. The **Samples** file should not contain a **file** column, you will have to fill in the name of the count file: ```parameters$fileofcount```.
+It is also possible to have a table, **tabulated file**, grouping the counts for each gene in each sample, in text or csv format. The **Samples** file should not contain a **file** column, you will have to enter the name of your file with this parameter: ```parameters$fileofcount```.
 <br/><br/>
 Example of a counts matrix, the column separator is a tabulation:
 
@@ -60,7 +60,7 @@ This **tabulated file** describes the design of experiments. The first and secon
 <br/><br/>
 The column **"color"** is optional, it allows to predefined the color of the sample in the graphs. If it is absent, askoR will assign colors itself. The column **"file"** is mandatory if you have samples counts files. In the example below, these files are grouped in a _"counts"_ folder. You do not need to specify the name of the **"input"** folder (i.e. input/counts/AC1R1_counts.txt) since, by default, it will search for it. 
 <br/><br/>
-Don't forget to fill in the name of your Samples file: ```parameters$sample_file```, no need to specify the "input" folder.
+Don't forget to enter the name of your Samples file with this parameter: ```parameters$sample_file```, no need to specify the "input" folder.
 <br/><br/>
 Example of a Samples.txt file:
 
@@ -76,7 +76,7 @@ Example of a Samples.txt file:
 
 ### Contrast file
 This **tabulated file** indicates contrasts you wish to make between your different **conditions**.
-The first column corresponds to the *condition* column of the **Samples** file, then the others are columns the comparisons to be made in the form **ConditionXvsConditionY**. Then under these columns, **ConditionX** will be noted **+** and **ConditionY** will be noted **-**, the rest **0**. You will have to fill in the name of your file: ```parameters$contrast_file```
+The first column corresponds to the *condition* column of the **Samples** file, then the others are columns the comparisons to be made in the form **ConditionXvsConditionY**. Then under these columns, **ConditionX** will be noted **+** and **ConditionY** will be noted **-**, the rest **0**. You will have to enter the name of your file with this parameter: ```parameters$contrast_file```
 <br/><br/>
 Example of contrasts file:
 
@@ -91,7 +91,7 @@ Example of contrasts file:
 
 
 ### Genes annotations file
-This **tabulated file** contains the annotations of your genes, it is optional. It can contain several columns but the first one must be the gene identifier.  You will have to fill in the name of your file: ```parameters$annotation```.
+This **tabulated file** contains the annotations of your genes, it is optional. It can contain several columns but the first one must be the gene identifier. You will have to enter the name of your file with this parameter: ```parameters$annotation```.
 <br/><br/>
 Example of annotation file:
 
@@ -104,7 +104,7 @@ Example of annotation file:
 | **...** |
 
 ### GO annotations file 
-This **tabulated file** will be **WITHOUT HEADER**, the first column contains the gene identifier and the second column contains all the corresponding GOs separated by a **comma**. This file is optional, you will have to fill in its name: ```parameters$geneID2GO_file```. (_[Cf. GO enrichment Section](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis))_
+This **tabulated file** will be **WITHOUT HEADER**, the first column contains the gene identifier and the second column contains all the corresponding GOs separated by a **comma**. This file is optional, you will have to enter the name of your file with this parameter: ```parameters$geneID2GO_file```. (_[Cf. GO enrichment Section](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis))_
 <br/><br/>
 Example of GOs annotation file:
 <table>
