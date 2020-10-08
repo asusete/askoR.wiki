@@ -41,7 +41,7 @@ parameters$sep="\t"
 In this example column 7 contains the counts and the gene identifiers are in the first column, it's a tabulate file so the column separator is a tabulation `<TAB>` encoded "\\t".
 
 #### Counts matrix file
-It is also possible to have a table, **tabulated file**, grouping the counts for each gene in each sample, in text or csv format. The **Samples** file should not contain a **file** column, you will have to enter the name of your file with this parameter: ```parameters$fileofcount```.
+It is also possible to have a table, **tabulated file**, grouping the counts for each gene in each sample, in text or csv format. The **Samples** file should not contain a **file** column, you will have to enter the name of your file with this parameter:&nbsp;```parameters$fileofcount```.
 <br/><br/>
 Example of a counts matrix, the column separator is a tabulation:
 
@@ -116,4 +116,4 @@ Example of GOs annotation file:
 </table>
 
 ## Out files
-All the generated files and images will be in a folder named by default **"DE_analysis"**, you can change this name: ```parameters$analysis_name```.
+All the generated files and images will be in a folder named by default **"DE_analysis"**, you can change this name:&nbsp;```parameters$analysis_name```.
