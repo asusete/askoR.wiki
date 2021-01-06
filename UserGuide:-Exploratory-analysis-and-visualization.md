@@ -30,7 +30,6 @@ These graphs allow you to check that you are filtering your data correctly or su
 You notice that the legend of the density graphs is too far below compared to the graph. You can correct this with the options ```parameters$densinset``` which modifies the position of the legend, it is also possible to define the number of columns with ```parameters$legendcol```. Sometimes you will have to test different values to get a correct position.
 <br/><br/>
 Finally, re-run "GEfilt" function:
-
 ```r
 # Set position the legend in bottom density graphe
 parameters$densinset = 0.20
