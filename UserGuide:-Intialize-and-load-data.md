@@ -1,12 +1,15 @@
-Now that we have our input files, look at the script, you should have these first lines:
+Now that you have your input files, look at the script **"AskoR_analysis_script.R"**. This file contains the different commands and parameters to run the differential analysis with AskoR. To get started, you need these first lines:
 ```r
+# workspace
+setwd("/path/to/your/wokspace/")
+
 # Path to askoR file 
 library(askoR)
 
 # Sets defaults parameters
 parameters<-Asko_start()
 ```
-Don't forget to r}place the paths, the first one to the _askoR.R_ script and the second one to your working directory (containing the **input** folder).
+Don't forget to replace the paths to your working directory "setwd" (containing the **input** folder).
 <br/><br/>
 Once this step has been completed, you will be able to indicate the names of the analysis files:
 ```r
@@ -39,7 +42,7 @@ parameters$col_counts = 7
 # field separator (default "\t")
 parameters$sep = "\t" 
 ```
-We are informed that two samples, "AC3R2" and "BC3R3", had problems during the experiments, it is requested to extract it from our analysis. No need to redo all the files, just use the parameter: ```parameters$rm_sample```.  You can provide a list of samples **"c("sample1","sample2","sample3",...)**, or a single sample **c("sample1")**. In the same way, if you only want to work on a part of your samples, you can use ```parameters$select_sample```.
+Imagine, we are informed that two samples, "AC3R2" and "BC3R3", had problems during the experiments, it is requested to extract it from our analysis. No need to redo all inputs files, just use the parameter: ```parameters$rm_sample``` to remove this samples. You can provide a list of samples **"c("sample1","sample2","sample3",...)**, or a single sample **c("sample1")**. In the same way, if you only want to work on a part of your samples, you can use ```parameters$select_sample``` to select the required samples.
 ```r
 # delete sample AC3R2 
 parameters$rm_sample = c("AC3R2","BC3R3")
@@ -48,10 +51,10 @@ It's time to load your data:
 ```r
 data<-loadData(parameters)
 ##
-##  Create directories:
-##   ../inst/extdata//DEG_test/ 
-##   ../inst/extdata//DEG_test/images/ 
-##   ../inst/extdata//DEG_test/Askomics/ 
+##  Created directories:
+##   ../inst/extdata/DEG_test/ 
+##   ../inst/extdata/DEG_test/images/ 
+##   ../inst/extdata/DEG_test/Askomics/ 
 ## 
 ## Samples:
 ##  [1] "AC1R1" "AC1R2" "AC1R3" "BC1R1" "BC1R2" "BC1R3" "AC2R1" "AC2R2" "AC2R3"
@@ -77,10 +80,12 @@ data<-loadData(parameters)
 ## BC2        0
 ## BC3        -
 ```
-You can see that two folders have been created in DEG_test:  
+You can see that two folders have been created in DEG_test:
+  
  - **images:** You can see that two folders have been created in DEG_test.
- - **Askomics:** will contain the results of the differential analysis for each contract. All these files are in a format readable by askomics. 
-Then the samples and conditions that have been loaded are displayed. These have been loaded into a structure called **"data"**. Some commands to display your data:
+ - **Askomics:** will contain the results of the differential analysis for each contrast. All these files are in a format readable by Askomics. 
+
+Then the samples and conditions that have been loaded are displayed. These have been loaded into a structure called **"data"**. See some commands to display your data:
 ```r
 # Displays all samples recorded
 data$samples  
