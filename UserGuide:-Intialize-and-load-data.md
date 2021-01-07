@@ -44,7 +44,7 @@ parameters$sep = "\t"
 ```
 Imagine, we are informed that two samples, "AC3R2" and "BC3R3", had problems during the experiments, it is requested to extract it from our analysis. No need to redo all inputs files, just use the parameter: ```parameters$rm_sample``` to remove this samples. You can provide a list of samples **"c("sample1","sample2","sample3",...)**, or a single sample **c("sample1")**. In the same way, if you only want to work on a part of your samples, you can use ```parameters$select_sample``` to select the required samples.
 ```r
-# delete sample AC3R2 
+# delete samples AC3R2 and BC3R3 
 parameters$rm_sample = c("AC3R2","BC3R3")
 ```
 It's time to load your data:
