@@ -60,7 +60,8 @@ In the folder **DEG_test/images/**, you should find the images representing your
 <br/><br/>
 
 ## Correlation
-We will assess the variability within the dataset, the ideal being that the intergroup variability, representing the differences between the experimental conditions, is greater than the intragroup variability, which can represent the technical or biological variability. One way to visualize the variation in a dataset is to use Multi-dimensional Scaling (MDS) or Principal Component Analysis (PCA) graphs. Results are typically presented as a two-dimensional plot in which the data is visualized along axes that describe the variation within the data set. In this way, a PCA or MDS graph can help visualize clustering among replicas and help identify technical or biological outliers.
+Before proceeding with the computations for differential expression, it is possible to produce a plot showing the sample relations based on multidimensional scaling. The ideal being that the intergroup variability, representing the differences between the experimental conditions, is greater than the intragroup variability, which can represent the technical or biological variability.<br/>
+One way to visualize the variation in a dataset is to use Multi-dimensional Scaling (MDS) or Principal Component Analysis (PCA) graphs. Results are typically presented as a two-dimensional plot in which the data is visualized along axes that describe the variation within the data set. In this way, a PCA or MDS graph can help visualize clustering among replicas and help identify technical or biological outliers.
 ```r
 GEcorr(asko_norm,parameters)
 ```
