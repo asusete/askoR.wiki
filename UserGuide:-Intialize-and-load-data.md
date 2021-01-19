@@ -3,10 +3,10 @@ Now that you have your input files, look at the script **"AskoR_analysis_script.
 # workspace
 setwd("/path/to/your/wokspace/")
 
-# Path to askoR file 
+# Load askoR library (if you have it installed).
 library(askoR)
 ### OR 
-# if you use AskoR.R file (available in the ScriptR directory)
+# If you use AskoR.R file (available in the ScriptR directory)
 source("/directory/where/you/downloaded/the/file/AskoR.R")
 
 # Sets defaults parameters
