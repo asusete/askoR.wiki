@@ -5,11 +5,14 @@ setwd("/path/to/your/wokspace/")
 
 # Path to askoR file 
 library(askoR)
+### OR 
+# if you use AskoR.R file (available in the ScriptR directory)
+source("/directory/where/you/downloaded/the/file/AskoR.R")
 
 # Sets defaults parameters
 parameters<-Asko_start()
 ```
-Don't forget to replace the paths to your working directory "setwd" (containing the **input** folder).
+Don't forget to replace the paths to your working directory "setwd" (containing the **input** folder) and if you use the AskoR.R script, specify its path as well.
 <br/><br/>
 Once this step has been completed, you will be able to indicate the names of the analysis files:
 ```r
