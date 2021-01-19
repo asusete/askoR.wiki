@@ -25,7 +25,7 @@ In the folder **DEG_test/images/**, you should find the images representing your
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_raw_data_1.png" alt="rawdata" width="400px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_filtered_data_1.png" alt="filtered" width="400px"/>
 
-These graphs allow you to check that you are filtering your data correctly or sufficiently. If,  however,the peak of non-expressed or very weakly expressed genes remains high, you can modify "CPM threshold" and/or "minimum samples" options.
+These graphs allow you to check that you are filtering your data correctly or sufficiently. If, however, the peak of non-expressed or very weakly expressed genes remains high, you can modify "CPM threshold" and/or "minimum samples" options.
 <br/><br/>
 You notice that the legend of the density graphs is too far below compared to the graph. You can correct this with the options ```parameters$densinset``` which modifies the position of the legend, it is also possible to define the number of columns with ```parameters$legendcol```. Sometimes you will have to test different values to get a correct position.
 <br/><br/>
@@ -60,15 +60,13 @@ In the folder **DEG_test/images/**, you should find the images representing your
 <br/><br/>
 
 ## Correlation
-From the filtered and normalized data, we can verify the correlation between our samples.
-Multi-dimensional scaling (MDS) plot or Principal Component Analysis (PCA) plot shows similarities and dissimilarities between samples in an unsupervised manner so that one can have an idea of the extent to which differential expression can be detected before carrying out formal tests. This also helps in identifying outlying samples for quality control.
+We will assess the variability within the dataset, the ideal being that the intergroup variability, representing the differences between the experimental conditions, is greater than the intragroup variability, which can represent the technical or biological variability. One way to visualize the variation in a dataset is to use Multi-dimensional Scaling (MDS) or Principal Component Analysis (PCA) graphs. Results are typically presented as a two-dimensional plot in which the data is visualized along axes that describe the variation within the data set. In this way, a PCA or MDS graph can help visualize clustering among replicas and help identify technical or biological outliers.
 ```r
 GEcorr(asko_norm,parameters)
 ```
 Several graphics will be saved in the **DEG_test/images/** folder.<br/>
-The first principal component specifies the direction with the largest variability in the data, the second component is the direction with the second largest variation, and so on.<br/>
-In this dataset, it can be seen that the samples cluster well within the experimental groups on dimensions 1 and 2, all condition B samples are on one side of the diagonal and condition A samples are on the other side.
 <br/><br/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_MDS_corr_axe1_2.png" alt="MDS" width="400px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_PCA_axe1_2.png" alt="PCA" width="400px"/>
-
+<br/><br/>
+In this dataset, it can be seen that the samples cluster well within the experimental groups on dimensions 1 and 2, all condition B samples are on one side of the diagonal and condition A samples are on the other side.
