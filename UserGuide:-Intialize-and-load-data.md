@@ -1,4 +1,5 @@
-Now that you have your input files, look at the script **"AskoR_analysis_script.R"**. This file contains the different commands and parameters to run the differential analysis with AskoR. To get started, you need these first lines:
+Now that we have checked our files, we can start the analysis. You will find an example of R script containing all commands we will discuss in the folder _**"ScriptR/AskoR_analysis_script.R"**_. <br/><br/> 
+First we will load our working directory and then our AskoR tool:
 ```r
 # workspace
 setwd("/path/to/your/wokspace/")
@@ -45,7 +46,33 @@ parameters$col_counts = 7
 # field separator (default "\t")
 parameters$sep = "\t" 
 ```
-Imagine, we are informed that two samples, "AC3R2" and "BC3R3", had problems during the experiments, it is requested to extract it from our analysis. No need to redo all inputs files, just use the parameter: ```parameters$rm_sample``` to remove this samples. You can provide a list of samples **"c("sample1","sample2","sample3",...)**, or a single sample **c("sample1")**. In the same way, if you only want to work on a part of your samples, you can use ```parameters$select_sample``` to select the required samples.
+If you don't want to work on all your samples, it is not necessary to modify all your files to remove them. Indeed, you have the possibility to select or delete samples. To do this you can use one of the two following options: 
+- ```parameters$rm_sample=c("sample1","sample2","sample3",...)``` to remove the samples you do not want to analyze.
+- ```parameters$select_sample=c("sample1","sample2","sample3",...)``` to select the samples you want to study. 
+
+You can also use regular expressions.<br/>
+Let's take the following samples as an example: 
+_AC1R1, AC1R2, AC1R3, AC2R1, AC2R2, AC2R3, BC1R1, BC1R2, BC1R3, BC2R1, BC2R2, BC2R3._<br/>
+You want to delete **all AC1** samples : 
+```r
+parameters$rm_sample="AC1.*"
+parameters$regex=TRUE
+# You no longer have the AC1R1, R2 and R3 samples.
+Samples:
+ [1] "BC1R1" "BC1R2" "BC1R3" "AC2R1" "AC2R2" "AC2R3" "BC2R1" "BC2R2" "BC2R3" "AC3R1" "AC3R2" "AC3R3" "BC3R1" "BC3R2"
+[15] "BC3R3"
+````
+Or you want to delete **all C1** samples:
+```r
+parameters$rm_sample=".*C1.*"
+parameters$regex=TRUE
+# You no longer have the AC1R1, R2, R3 and BC1R1, R2, R3 samples.
+Samples:
+ [1] "AC2R1" "AC2R2" "AC2R3" "BC2R1" "BC2R2" "BC2R3" "AC3R1" "AC3R2" "AC3R3" "BC3R1" "BC3R2" "BC3R3"
+````
+This also works for the _"select_sample"_ parameter.<br/><br/>
+
+In this sudy, we are informed that two samples, "AC3R2" and "BC3R3", had problems during the experiments, it is requested to extract it from our analysis. 
 ```r
 # delete samples AC3R2 and BC3R3 
 parameters$rm_sample = c("AC3R2","BC3R3")
