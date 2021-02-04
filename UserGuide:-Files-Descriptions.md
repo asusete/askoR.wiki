@@ -79,7 +79,7 @@ Example of a Samples.txt file content:
 ### Contrast file
 This **tabulated file** indicates contrasts you wish to make between your different **conditions**.
 The first column corresponds to the *condition* column of the **Samples.txt file**, then the others are columns the comparisons to be made.<br/>
-The names of the comparisons should be in the form first condition (AC1) vs second condition (AC2), without space: **"AC1vsAC2"**. Then under these columns, **AC1** will be noted **+** and **AC2** will be noted **-**, the rest **0**. <br/>
+The names of the comparisons should be in the form first condition (AC1) vs second condition (AC2), without space: **"AC1vsAC2"**. Then under these columns, **"AC1"** will be noted **"+"** and **"AC2"** will be noted **"-"**, the rest **"0"**. <br/>
 You will have to enter the name of your file with this parameter: ```parameters$contrast_file="Contrasts.txt"```
 <br/><br/>
 Example of Contrasts.txt file content:
