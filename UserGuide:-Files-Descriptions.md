@@ -119,6 +119,3 @@ Example of GOs annotation file content:
 <tr><td>Gene_000005</td><td>&nbsp;&nbsp;&nbsp;&nbsp;GO:0005525,GO:0005525,GO:0005525</td></tr>
 <tr><td>...</td><td></td></tr>
 </table>
-
-## Out files
-All the generated files and images will be in a folder named by default **"DE_analysis"**, you can change this name: ```parameters$analysis_name="DEG_test"```.
