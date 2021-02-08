@@ -14,12 +14,14 @@ source("/directory/where/you/downloaded/the/file/AskoR.R")
 parameters<-Asko_start()
 ```
 Don't forget to replace the paths to your working directory "setwd" (containing the **input** folder) and if you use the AskoR.R script, specify its path as well.
-<br/><br/>
-Once this step has been completed, you will be able to indicate the names of the analysis files:
+<br/>
+All the generated files and images will be in a folder named by default **"DE_analysis"**, you can change this name: 
 ```r
 # output directory name (default DE_analysis)
 parameters$analysis_name="DEG_test"
-
+```
+Once these steps have been completed, you can enter the names of the different files used in the analysis:
+```r
 # input files:
 # matrix of different contrasts desired
 parameters$contrast_file = "Contrasts.txt"    
