@@ -22,7 +22,6 @@ parameters$analysis_name="DEG_test"
 ```
 Once these steps have been completed, you can enter the names of the different files used in the analysis:
 ```r
-# input files:
 # matrix of different contrasts desired
 parameters$contrast_file = "Contrasts.txt"    
 # file containing the functional annotations for each gene
