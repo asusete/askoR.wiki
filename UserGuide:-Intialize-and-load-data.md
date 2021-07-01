@@ -82,7 +82,7 @@ It's time to load your data:
 ```r
 data<-loadData(parameters)
 ##
-##  Created directories:
+## Created directories:
 ##       ./DEG_test/ 
 ##	 ./DEG_test/DataExplore/ 
 ##	 ./DEG_test/DEanalysis/ 
