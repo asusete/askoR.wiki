@@ -73,7 +73,7 @@ Samples:
 ````
 This also works for the _"select_sample"_ parameter.<br/><br/>
 
-In this sudy, we are informed that two samples, "AC3R2" and "BC3R3", had problems during the experiments, it is requested to extract it from our analysis. 
+In this study, we are informed that two samples, "AC3R2" and "BC3R3", had problems during the experiments, it is requested to extract it from our analysis. 
 ```r
 # delete samples AC3R2 and BC3R3 
 parameters$rm_sample = c("AC3R2","BC3R3")
@@ -115,7 +115,7 @@ data<-loadData(parameters)
 ```
 You can see that two folders have been created in DEG_test:
   
- - **DataExplore:** will contain all images created by _filtering_, _normalisation_ and _correlation_ functions.
+ - **DataExplore:** will contain all images created by _filtering_, _normalization_ and _correlation_ functions.
  - **DEanalysis** with two sub-folder : 1) **AskoTables** will contain the results of the differential analysis for each contrast. These files are in a format readable by Askomics. 2) **Images** with all VD, MDA and heatmap plots. _(See [DE analysis section](https://github.com/asusete/askoR/wiki/UserGuide:-DE-analysis))_
 
 Then the samples and conditions that have been loaded are displayed. These have been loaded into a structure called **"data"**. See some commands to display your data:
@@ -200,7 +200,7 @@ dim(data$dge$counts)[2]
 ## [1] 16
 ```
 
-The next step is to generate files describing your experiences for Askomics integration (context, contrast, condition).<br/>
+The next step is to generate files describing your experiences for Askomics integration _(context, contrast and condition)_.<br/>
 **IMPORTANT:** Even if you don't plan to use Askomics, this command is **mandatory** because it generates a data structure **"asko_data"** that will be used in the further analysis.
 ```r
 asko_data<-asko3c(data, parameters)
