@@ -200,7 +200,7 @@ dim(data$dge$counts)[2]
 ## [1] 16
 ```
 
-The next step is to generate the files describing your experiences for Askomics.<br/>
+The next step is to generate files describing your experiences for Askomics integration (context, contrast, condition).<br/>
 **IMPORTANT:** Even if you don't plan to use Askomics, this command is **mandatory** because it generates a data structure **"asko_data"** that will be used in the further analysis.
 ```r
 asko_data<-asko3c(data, parameters)
