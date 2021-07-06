@@ -17,7 +17,7 @@ Don't forget to replace the paths to your working directory "setwd" (containing 
 <br/>
 All the generated files and images will be in a folder named by default **"AskoRanalysis"**, you can change this name: 
 ```r
-# output directory name (default DE_analysis)
+# output directory name (default AskoRanalysis)
 parameters$analysis_name="DEG_test"
 ```
 Once these steps have been completed, you can enter the names of the different files used in the analysis:
