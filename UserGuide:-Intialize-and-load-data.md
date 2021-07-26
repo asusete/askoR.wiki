@@ -29,13 +29,7 @@ parameters$annotation = "Genes_annotations.txt"
 # GO annotation files
 parameters$geneID2GO_file = "GO_annotations.txt"   
 ```
- - If you use a counts matrix :
-```r
-# matrix of count for all samples/conditions
-parameters$fileofcount = "CountsMatrix.txt"  
-# file describing all samples
-parameters$sample_file = "Samples_CountsMatrix.txt"  
-```
+
  - If you use files of counts :
 ```r
 # file describing all samples
@@ -47,9 +41,18 @@ parameters$col_counts = 7
 # field separator (default "\t")
 parameters$sep = "\t" 
 ```
-If you don't want to work on all your samples, it is not necessary to modify all your files to remove them. Indeed, you have the possibility to select or delete samples. To do this you can use one of the two following options: 
+
+ - If you use a counts matrix :
+```r
+# matrix of count for all samples/conditions
+parameters$fileofcount = "CountsMatrix.txt"  
+# file describing all samples
+parameters$sample_file = "Samples_CountsMatrix.txt"  
+```
+
+If you don't want to work on all your samples, it is not necessary to modify all your files to remove them. Indeed, you have the possibility to select or delete samples. To do this you can use one of the two following options:
 - ```parameters$rm_sample=c("sample1","sample2","sample3",...)``` to remove the samples you do not want to analyze.
-- ```parameters$select_sample=c("sample1","sample2","sample3",...)``` to select the samples you want to study. 
+- ```parameters$select_sample=c("sample1","sample2","sample3",...)``` to select the samples you want to study.  
 
 You can also use regular expressions.<br/>
 Let's take the following samples as an example: 
@@ -83,11 +86,11 @@ It's time to load your data:
 data<-loadData(parameters)
 ##
 ## Created directories:
-##       ./DEG_test/ 
+##   ./DEG_test/ 
 ##	 ./DEG_test/DataExplore/ 
 ##	 ./DEG_test/DEanalysis/ 
-##       ./DEG_test/DEanalysis/Images/ 
-##       ./DEG_test/DEanalysis/AskoTables/ 
+##   ./DEG_test/DEanalysis/Images/ 
+##   ./DEG_test/DEanalysis/AskoTables/ 
 ## 
 ## Samples:
 ##  [1] "AC1R1" "AC1R2" "AC1R3" "BC1R1" "BC1R2" "BC1R3" "AC2R1" "AC2R2" "AC2R3"
@@ -116,7 +119,9 @@ data<-loadData(parameters)
 You can see that two folders have been created in DEG_test:
   
  - **DataExplore:** will contain all images created by _filtering_, _normalization_ and _correlation_ functions.
- - **DEanalysis** with two sub-folder : 1) **AskoTables** will contain the results of the differential analysis for each contrast. These files are in a format readable by Askomics. 2) **Images** with all VD, MDA and heatmap plots. _(See [DE analysis section](https://github.com/asusete/askoR/wiki/UserGuide:-DE-analysis))_
+ - **DEanalysis** with two sub-folder : <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1) **AskoTables** will contain the results of the differential analysis for each contrast. These files are in a format readable by Askomics.<br/> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2) **Images** with all VD, MDA and heatmap plots. _(See [DE analysis section](https://github.com/asusete/askoR/wiki/UserGuide:-DE-analysis))_
 
 Then the samples and conditions that have been loaded are displayed. These have been loaded into a structure called **"data"**. See some commands to display your data:
 ```r
