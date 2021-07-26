@@ -1,11 +1,10 @@
 ## Differential gene expression analysis
 
-The differential expression analysis can be started. We will play with the following parameters:
- - FDR threshold value
- - logFC threshold value
- - normalization method (TMM/RLE/upperquartile/none)
- - p-value adjust method (holm/hochberg/hommel/bonferroni/BH/BY/fdr/none)
- - GLM method (lrt/qlf)
+Differential expression analysis is made with edgeR. AskoR uses the calcNormFactors function of the edgeR library, for scaling the data  among all libraries and removing the effects of outliers. The default method of this normalization procedure uses a trimmed mean of M-values (TMM) between each pair of samples, but can be changed by the users to Relative Log expression (RLE) or upperquartile. For general experiments, edgeR uses the Cox-Reid profile-adjusted likelihood method in estimating dispersion. This method is based on the idea of approximate conditional likelihood. It takes care of multiple factors by fitting generalized linear models (GLM) with a design matrix. After that we can proceed with testing procedures for determining differential expression using the _"likelihood ratio test"_ (LRT) or _"quasi-likelihood ratio f-test"_ (QLF). The  testing  can  be  done  by  using  the  glmLRT() or functions glmFit().<br/>
+
+For each contrast, results of the test are displayed and a file is created to store information about all the tested genes and also about the differentially expressed genes (DEGs). These files are in a format readable by Askomics to facilitate the integration of these data in this tool. The function also generates graphical outputs (Volcano, Mean-Difference plots and Heatmap plot of top list of the DEGs).<br/>
+
+Several parameters can be used :
 
 ```r
 # FDR threshold
