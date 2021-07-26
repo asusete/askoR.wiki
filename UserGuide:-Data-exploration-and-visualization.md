@@ -55,7 +55,9 @@ You can choose another normalization method by modify ```parameters$normal_metho
 # run normalization
 asko_norm<-GEnorm(asko_filt, asko_data, data, parameters)
 ```
+<p align="center">
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_boxplot_logcpm_after_norm.png" alt="boxplot" width="400px"/>
+</p>
 
 You can see heatmap if you use ```parameters$norm_counts == TRUE``` :
 ```{r run_askor14b}
