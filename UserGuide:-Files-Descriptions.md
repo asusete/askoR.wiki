@@ -54,7 +54,6 @@ Example of a counts matrix content:
  Gene_000006 | 9 | 4 | 5 | 21 | 15 | 12 | **...**
  **...** |
 
-
 ### Samples file
 This **tabulated file** describes the design of experiments. The first and second columns are mandatory and are named **"sample"** and **"condition"**. You may have several other columns. The contents of the condition column will be the same as in the **Contrast** file.
 <br/><br/>
@@ -75,7 +74,6 @@ Example of a Samples.txt file content:
  BC1R2 | BC1 | B | C1 | saddlebrown | counts/BC1R2_counts.txt
  **...** |
 
-
 ### Contrast file
 This **tabulated file** indicates contrasts you wish to make between your different **conditions**.
 The first column corresponds to the *condition* column of the **Samples.txt file**, then the others are columns the comparisons to be made.<br/><br/>
@@ -93,13 +91,12 @@ Example of Contrasts.txt file content:
  BC2 | 0 | 0 | 0 | - | **...**
  **...** |
 
-
 ### Genes annotations file
 This **tabulated file** contains the annotations of your genes (optional). It can contain several columns but the first one must be the **gene identifier** and named **SeqName**.  You will have to enter the name of your file with this parameter: ```parameters$annotation="annotations.txt"```.
 <br/><br/>
 Example of annotation file content:
 
- SeqName | Description
+ SeqName | Description 
  :-|:-
  Gene_000001 | hypothetical protein pbra 009537
  Gene_000002 | hypothetical protein pbra 009324
@@ -107,11 +104,10 @@ Example of annotation file content:
  Gene_000004 | hypothetical protein pbra 009496
  **...** |
 
-
 ### GO annotations file 
 This **tabulated file** will be **WITHOUT HEADER**, the first column contains the gene identifier and the second column contains all the corresponding GOs separated by a **comma**. This file is optional, you will have to enter the name of your file with this parameter: ```parameters$geneID2GO_file="GO_annotations.txt"```. _([Cf. GO enrichment Section](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis))_
 <br/><br/>
-Example of GOs annotation file content:
+Example of GOs annotation file:
 <table>
 <tr><td>Gene_000001</td><td>&nbsp;&nbsp;&nbsp;&nbsp;GO:0003676,GO:0015074</td></tr>
 <tr><td>Gene_000002</td><td>&nbsp;&nbsp;&nbsp;&nbsp;GO:0003676,GO:0015074</td></tr>
