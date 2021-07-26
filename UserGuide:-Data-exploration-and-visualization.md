@@ -62,7 +62,6 @@ You can see heatmap if you use ```parameters$norm_counts == TRUE``` :
 parameters$CompleteHeatmap=TRUE
 asko_norm<-GEnorm(asko_filt, asko_data, data, parameters)
 ```
-<img src="" alt="" width="400px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_heatmap_CPMcounts_per_sample.png" alt="heatmap1" width="400px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_heatmap_meanCounts_per_condi.png" alt="heatmap2" width="400px"/>
 <br/><br/>
