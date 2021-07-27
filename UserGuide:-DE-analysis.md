@@ -75,7 +75,6 @@ First lines of the :
 
 You'll find in **"DEG_test/images/"** directory, les Volcano, MD plots and heatmap for each contrast.<br/><br/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/AC3vsBC3_MeanDifference_of_ExpressionData.png" alt="DEplot1" width="400px"/>
-<img src="" alt="" width="400px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/AC3vsBC3_VolcanoPlot.png" alt="DEplot2" width="400px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/AC3vsBC3_topDGE_heatmap.png" alt="DEplot3" width="400px"/>
 
