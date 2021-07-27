@@ -4,12 +4,13 @@ For **UpSetR graphs**, you need to specify the type of comparison wanted: **all 
 
 ## Venn diagram
 To display the Venn diagrams, you need to specify the type of comparison wanted ```parameters$VD```:
- - "all"  : Create VennDiagrams for all differentially expressed genes
- - "up"   : Create VennDiagrams for gene expressed UP
- - "down" : Create VennDiagrams for gene expressed DOWN
- - "both" : Create VennDiagrams for gene expressed UP and DOWN (in the same graph)
+ - all : Create VennDiagrams for all differentially expressed genes
+ - up : Create VennDiagrams for gene expressed UP
+ - down : Create VennDiagrams for gene expressed DOWN
+ - both : Create VennDiagrams for gene expressed UP and DOWN (in the same graph)
 
-Next, you must provide a list of the comparisons to display: ```parameters$compaVD```. For exemple :
+Next, you must provide a list of the comparisons to display: ```parameters$compaVD```.<br/>
+For exemple :
 ```r
 # this create 1 venn diagram
 parameters$compaVD=c("Ctrast1-Ctrast2-Ctrast3") 
@@ -17,15 +18,6 @@ parameters$compaVD=c("Ctrast1-Ctrast2-Ctrast3")
 parameters$compaVD=c("Ctrast1-Ctrast2-Ctrast3", 
                      "Ctrast4-Ctrast5-Ctrast6",
                      "Ctrast7-Ctrast8-Ctrast9")
-```
-Be careful, with the VD="both" you will only have to provide two contrasts. Example:
-```r
-# this create 1 venn diagram
-parameters$compaVD=c("Ctrast1-Ctrast2") 
-# this create 3 venn diagrams
-parameters$compaVD=c("Ctrast1-Ctrast2", 
-                     "Ctrast1-Ctrast3",
-                     "Ctrast2-Ctrast3")
 ```
 With our data, we will make 3 Venn diagrams for the different types (all, up and down).
 ```r
@@ -45,7 +37,7 @@ VD(resDEG, parameters, asko_data)
 parameters$VD = "down"
 VD(resDEG, parameters, asko_data)
 ```
-To use the VD="both" option, we can provide list of two contrasts.
+With the VD="both" you will **only** have to provide **two** contrasts.
 ```r
 # graph type "both"
 parameters$compaVD = c("AC1vsBC1-AC2vsBC2",
@@ -64,12 +56,14 @@ All graphs will appear in a folder named **"DEG_test/vennDiagrams/"**. Some exam
 
 ## Upset graphs
 You can display all contrast, you just need to specify the type of comparison wanted ```parameters$upset_basic```:
- - "all"   : Create chart for all differentially expressed genes
- - "up"    : Create chart for gene expressed UP
- - "down"  : Create chart for gene expressed DOWN
- - "mixed" : Create chart for gene expressed UP and DOWN (in the same graph)
- - NULL    : Don't make graphs
-You can display multiples graphs based on list of contrast ```parameters$upset_list```, you need to precise the type of comparison ```parameters$upset_type```. Example:
+ - all   : Create chart for all differentially expressed genes
+ - up    : Create chart for gene expressed UP
+ - down  : Create chart for gene expressed DOWN
+ - mixed : Create chart for gene expressed UP and DOWN (in the same graph)
+ - NULL  : Don't make graphs
+
+You can display multiples graphs based on list of contrast ```parameters$upset_list```, you need to precise the type of comparison ```parameters$upset_type```. <br/>
+Example:
 ```r
 # Precise type of comparison: all, down, up, mixed.
 parameters$upset_type = "all"
