@@ -62,6 +62,7 @@ resDEG<-DEanalysis(asko_norm, data, asko_data, parameters)
 ##
 ```
 For each contrast, you will find the number of over- or under-expressed genes. Genotype B does not show any major effects of the treatment, unlike genotype A. We also observe a certain number of differentially expressed genes between the genotypes. Files with complete DEG analysis results are in **DEG_test/DEanalysis/AskoTables/** folder. 
+
 Each file contain statistics tests results : 
 | Test_id | measured_in@Contrast | is@gene | logFC | FC	PValue | Expression | Significance | logCPM | LR | FDR |
 |:-|:-|:-|-:|-:|:-:|:-:|-:|-:|-:|
@@ -80,6 +81,7 @@ Gene_000002 | 0 | 0 | 0 | *...* | 0 | 0 | hypothetical protein |
 Gene_000003 | -1 | 0 | 0 | *...* | 0 | 0 | histone-lysine n-methyltransferase nsd2 |
 Gene_000004 | 1 | 1 | 0 | *...* | -1 | 0 | hypothetical protein |
 |**...** |
+
 
 You'll find in **"DEG_test/DEanalysis/images/"** directory, les Volcano, MD plots and heatmap for each contrast.<br/><br/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/AC3vsBC3_MeanDifference_of_ExpressionData.png" alt="DEplot1" width="400px"/>
