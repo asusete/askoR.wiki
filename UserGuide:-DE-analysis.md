@@ -75,10 +75,10 @@ A file named **"DEG_test_summary_DE"** is located in the **DEG_test/DEanalysis/*
 
 First lines of the **summary** file :
 |  | AC1vsAC2 | AC1vsAC3 | AC2vsAC3 | BC1vsBC2 | BC1vsBC3 | BC2vsBC3 | AC1vsBC1 | AC2vsBC2 | AC3vsBC3 | Description|
-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-|
-Gene_000002 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | hypothetical protein |
-Gene_000003 | -1 | 0 | 0 | 0 | 0 | 0 | -1 | 0 | 0 | histone-lysine n-methyltransferase nsd2 |
-Gene_000004 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | -1 | 0 | hypothetical protein |
+|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-|
+Gene_000002 | 0 | 0 | 0 | *...* | 0 | 0 | 0 | hypothetical protein |
+Gene_000003 | -1 | 0 | 0 | *...* | -1 | 0 | 0 | histone-lysine n-methyltransferase nsd2 |
+Gene_000004 | 1 | 1 | 0 | *...* | 0 | -1 | 0 | hypothetical protein |
 |**...** |
 
 You'll find in **"DEG_test/DEanalysis/images/"** directory, les Volcano, MD plots and heatmap for each contrast.<br/><br/>
