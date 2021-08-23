@@ -75,7 +75,7 @@ A file named **"DEG_test_summary_DE"** is located in the **DEG_test/DEanalysis/*
 
 First lines of the **summary** file :
 |  | AC1vsAC2 | AC1vsAC3 | AC2vsAC3 | *...* | AC2vsBC2 | AC3vsBC3 | Description|
-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-|
+|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-|
 Gene_000002 | 0 | 0 | 0 | *...* | 0 | 0 | hypothetical protein |
 Gene_000003 | -1 | 0 | 0 | *...* | 0 | 0 | histone-lysine n-methyltransferase nsd2 |
 Gene_000004 | 1 | 1 | 0 | *...* | -1 | 0 | hypothetical protein |
