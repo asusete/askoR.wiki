@@ -1,7 +1,7 @@
 ## Input files description
 You'll find a test set in the **inst/extdata/input** folder. It'll be used for the rest of the documentation. Contents of **input** folder: 
 
-  - **Count matrix file**: CountsMatrix.txt **OR** Counts files per samples: files in "counts" directory _(counts.tgz)_
+  - **Count matrix file**: CountsMatrix.txt **OR** Counts files per samples: files in "counts" directory _(counts.zip)_
   - **Samples file**: Samples_CountsMatrix.txt **OR** Samples_CountsFiles.txt 
   - **Contrasts file**: Contrasts.txt
   - **Genes annotations file**: Genes_annotations.txt (optional)
@@ -105,7 +105,8 @@ Example of annotation file content:
  **...** |
 
 ### GO annotations file 
-This **tabulated file** will be **WITHOUT HEADER**, the first column contains the gene identifier and the second column contains all the corresponding GOs separated by a **comma**. This file is optional, you will have to enter the name of your file with this parameter: ```parameters$geneID2GO_file="GO_annotations.txt"```. _([Cf. GO enrichment Section](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis))_
+This **tabulated file** will be **WITHOUT HEADER**, the first column contains the gene identifier and the second column contains all the corresponding GOs separated by a **comma**. This file is optional, you will have to enter the name of your file with this parameter: ```parameters$geneID2GO_file="GO_annotations.txt"```. <br/>
+**NOTE:** This file is mandatory for GO enrichment analysis _([Cf. GO enrichment Section](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis))_, for clustering analysis it is not mandatory, you just won't have GO enrichment on your clusters _([Cf. ClustAndGO Section]())_.
 <br/><br/>
 Example of GOs annotation file:
 <table>

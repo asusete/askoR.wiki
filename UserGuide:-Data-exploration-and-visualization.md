@@ -20,15 +20,15 @@ The filtered data is saved in a structure called here: **asko_filt**.<br/>
 In the folder **DEG_test/DataExplore/**, you should find the images representing your data before and after filtering.<br/><br/>
 These graphs allow you to check that you are filtering your data correctly or sufficiently. If, however, the peak of non-expressed or very weakly expressed genes remains high, you can modify "CPM threshold" and/or "minimum samples" options.
 
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_boxplot_logcpm_before_filtering.png" alt="boxplot1" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_boxplot_logcpm_after_filtering.png" alt="boxplot2" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Boxplot_logcpm_before_filtering.png" alt="boxplot1" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Boxplot_logcpm_after_filtering.png" alt="boxplot2" width="400px"/>
 
 From the boxplots we see that overall the density distributions of raw log-intensities are not identical but still not very different. If a sample is really far above or below the blue horizontal line we may need to investigate that sample further.
 
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_barplot_logcpm_before_filtering.png" alt="barplot1" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_barplot_logcpm_after_filtering.png" alt="barplot2" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_raw_data_1.png" alt="rawdata" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_filtered_data_1.png" alt="filtered" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Barplot_logcpm_before_filtering.png" alt="barplot1" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Barplot_logcpm_after_filtering.png" alt="barplot2" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/DensityGraph_RawData_1.png" alt="rawdata" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/DensityGraph_FilteredData_1.png" alt="filtered" width="400px"/>
 
 Barplots and density graphs representing data before and after the filter process. These graphs allow to check that the data are correctly or sufficiently filtered. If the peak of non-expressed or very weakly expressed genes remains high, "CPM threshold" and/or "minimum samples" options can be modified.
 <br/><br/>
@@ -43,8 +43,8 @@ parameters$legendcol = 8
 # run filtering
 asko_filt<-GEfilt(data, parameters)
 ```
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_raw_data.png" alt="rawdata" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_filtered_data.png" alt="filtered" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/DensityGraph_RawData.png" alt="rawdata" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/DensityGraph_FilteredData.png" alt="filtered" width="400px"/>
 
 ## Normalize data
 Since the sequencing depth might differ between samples, a per-sample library size normalization must be performed before samples can be compared.<br/>
@@ -56,7 +56,7 @@ You can choose another normalization method by modify ```parameters$normal_metho
 asko_norm<-GEnorm(asko_filt, asko_data, data, parameters)
 ```
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_boxplot_logcpm_after_norm.png" alt="boxplot" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Boxplot_logcpm_after_norm.png" alt="boxplot" width="400px"/>
 </p>
 
 You can see heatmap if you use ```parameters$norm_counts == TRUE``` :
@@ -64,8 +64,8 @@ You can see heatmap if you use ```parameters$norm_counts == TRUE``` :
 parameters$CompleteHeatmap=TRUE
 asko_norm<-GEnorm(asko_filt, asko_data, data, parameters)
 ```
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_heatmap_CPMcounts_per_sample.png" alt="heatmap1" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_heatmap_meanCounts_per_condi.png" alt="heatmap2" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_CPMcounts_per_sample.png" alt="heatmap1" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/Heatmap_CPMmean_per_condition.png" alt="heatmap2" width="400px"/>
 <br/><br/>
 
 Normalized data is saved in a structure called here : **asko_norm**. <br/>
@@ -79,12 +79,12 @@ GEcorr(asko_norm,parameters)
 ```
 Several graphics will be saved in the **DEG_test/DataExplore/** folder.<br/>
 <br/><br/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_MDS_corr_axe1_2.png" alt="MDS" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/DEG_test_PCA_axe1_2.png" alt="PCA" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata//WikiImgs/MDS_corr_axe1_2.png" alt="MDS" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata//WikiImgs/PCA_axe1_2.png" alt="PCA" width="400px"/>
 
 MDS and PCA arranges the points on the plot so that the distances among each pair of points correlates as best as possible to the dissimilarity between those two samples. In the plot above, samples from each conditions are more likely to be similar to samples from the same condition, than samples from the other conditions. Visualized as clusters of different colors, all condition B samples are on one side of the diagonal and condition A samples are on the other side.<br/>
 <br/><br/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/DataExplore/DEG_test_correlogram.png" alt="Correlogram" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata//WikiImgs/Correlogram.png" alt="Correlogram" width="400px"/>
 
 Correlogram plot generated by AskoR to describe sample correlations. Each cell represents a pairwise comparison and each correlation coefficient is represented by an ellipse whose ‘diameter’, direction, and color depict the accordance for that pair of samples. Highly correlated samples are depicted as thin blue ellipses, while poorly correlated samples are depicted as red ellipses with wide diameters. 
 <br/><br/>

@@ -5,6 +5,11 @@ Differential expression analysis is made with edgeR. AskoR uses the calcNormFact
 For each contrast, results of the test are displayed and a file is created to store information about all the tested genes and also about the differentially expressed genes (DEGs). These files are in a format readable by Askomics to facilitate the integration of these data in this tool. The function also generates graphical outputs (Volcano, Mean-Difference plots and Heatmap plot of top list of the DEGs).<br/>
 
 Several parameters can be used :
+ - FDR threshold value
+ - logFC threshold value
+ - normalization method (TMM/RLE/upperquartile/none)
+ - p-value adjust method (holm/hochberg/hommel/bonferroni/BH/BY/fdr/none)
+ - GLM method (lrt/qlf)
 
 ```r
 # FDR threshold
@@ -61,7 +66,7 @@ resDEG<-DEanalysis(asko_norm, data, asko_data, parameters)
 ## Create Summary file
 ##
 ```
-For each contrast, you will find the number of over- or under-expressed genes. Genotype B does not show any major effects of the treatment, unlike genotype A. We also observe a certain number of differentially expressed genes between the genotypes. Files with complete DEG analysis results are in **DEG_test/DEanalysis/AskoTables/** folder. 
+For each contrast, you will find the number of over- or under-expressed genes. Genotype B does not show any major effects of the treatment, unlike genotype A. We also observe a certain number of differentially expressed genes between the genotypes. Files with complete DEG analysis results are in **DEG_test/DEanalysis/AskoTables/** folder. <br/><br/>
 
 Each file contain statistics tests results : 
 | Test_id | measured_in@Contrast | is@gene | logFC | FC	PValue | Expression | Significance | logCPM | LR | FDR |
@@ -84,7 +89,7 @@ Gene_000004 | 1 | 1 | 0 | *...* | -1 | 0 | hypothetical protein |
 
 
 You'll find in **"DEG_test/DEanalysis/images/"** directory, les Volcano, MD plots and heatmap for each contrast.<br/><br/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/AC3vsBC3_MeanDifference_of_ExpressionData.png" alt="DEplot1" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/AC3vsBC3_VolcanoPlot.png" alt="DEplot2" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/DEG_test/images/AC3vsBC3_topDGE_heatmap.png" alt="DEplot3" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_MeanDifference_of_ExpressionData.png" alt="DEplot1" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_VolcanoPlot.png" alt="DEplot2" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC3vsBC3_topDGE_heatmap.png" alt="DEplot3" width="400px"/>
 
