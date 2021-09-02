@@ -56,9 +56,9 @@ To satisfy the maximum number of users, individualized graphs by GO category are
 
 Example of detailed graphs:
 <p align="center">
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_BP_GOgraph.png" alt="BP_GOgraph" width="250px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_CC_GOgraph.png" alt="CC_GOgraph" width="250px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_MF_GOgraph.png" alt="MF_GOgraph" width="250px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_BP_GOgraph.png" alt="BP_GOgraph" width="275px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_CC_GOgraph.png" alt="CC_GOgraph" width="275px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_MF_GOgraph.png" alt="MF_GOgraph" width="275px"/>
 </p>
 <br/><br/>
 
