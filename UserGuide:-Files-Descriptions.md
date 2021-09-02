@@ -106,7 +106,7 @@ Example of annotation file content:
 
 ### GO annotations file 
 This **tabulated file** will be **WITHOUT HEADER**, the first column contains the gene identifier and the second column contains all the corresponding GOs separated by a **comma**. This file is optional, you will have to enter the name of your file with this parameter: ```parameters$geneID2GO_file="GO_annotations.txt"```. <br/>
-**NOTE:** This file is mandatory for GO enrichment analysis _([Cf. GO enrichment Section](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis))_, for clustering analysis it is not mandatory, you just won't have GO enrichment on your clusters _([Cf. ClustAndGO Section]())_.
+**NOTE:** This file is mandatory for GO enrichment analysis _([Cf. GO enrichment Section](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis))_, for clustering analysis it is not mandatory, you just won't have GO enrichment on your clusters _([Cf. ClustAndGO Section](https://github.com/asusete/askoR/wiki/UserGuide:-Clustering-and-Co-expression))_.
 <br/><br/>
 Example of GOs annotation file:
 <table>
