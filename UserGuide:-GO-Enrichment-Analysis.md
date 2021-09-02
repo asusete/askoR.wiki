@@ -60,7 +60,7 @@ Example of detailed graphs:
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_CC_GOgraph.png" alt="CC_GOgraph" width="275px"/>
 <img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_MF_GOgraph.png" alt="MF_GOgraph" width="275px"/>
 </p>
-<br/><br/>
+
 
 ### Tabular outputs
 #### Global ouput
