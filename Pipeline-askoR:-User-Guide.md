@@ -14,5 +14,5 @@ Several steps are performed: data filters (cpm method), normalize this filtered 
 - [DE analysis](https://github.com/asusete/askoR/wiki/UserGuide:-DE-analysis)
 - [Basic comparisons](https://github.com/asusete/askoR/wiki/UserGuide:-Basic-comparisons)
 - [GO Enrichment Analysis](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis)
-- [Co-expression and clustering](https://github.com/asusete/askoR/wiki/UserGuide:-Co-Expression-Analysis)
+- [Co-Expression Analysis](https://github.com/asusete/askoR/wiki/UserGuide:-Co-Expression-Analysis)
 - [Tips and Tricks](https://github.com/asusete/askoR/wiki/UserGuide:-Tips-and-tricks)
