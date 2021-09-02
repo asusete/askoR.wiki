@@ -1,1 +1,0 @@
-### The function and the tutorial are being written/finalized. Please wait!
