@@ -8,4 +8,5 @@
   - [Basic comparisons](https://github.com/asusete/askoR/wiki/UserGuide:-Basic-comparisons)
   - [GO Enrichment Analysis](https://github.com/asusete/askoR/wiki/UserGuide:-GO-Enrichment-Analysis)
   - [Co-expression and clustering](https://github.com/asusete/askoR/wiki/UserGuide:-Clustering-and-Co-expression)
+  - [Tips and Tricks](https://github.com/asusete/askoR/wiki/UserGuide:-Tips-and-tricks)
 - [Parameters table](https://github.com/asusete/askoR/wiki/Pipeline-askoR:-Parameters-Table)
