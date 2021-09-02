@@ -46,16 +46,16 @@ A **"DEG_test/GOenrichment/OnContrasts/"** directory will be created with all GO
 Global graphs are created, for each contrast, highlighting either the p-value or the enrichment ratio in the 3 GO categories. 
 
 Example of global graphs:
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_Pvalue_BUBBLESgraph.png" alt="Pvalue_BUBBLESgraph" width="400px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_Ratio_BUBBLESgraph.png" alt="Ratio_BUBBLESgraph" width="400px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_Pvalue_BUBBLESgraph.png" alt="Pvalue_BUBBLESgraph" width="300px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_Ratio_BUBBLESgraph.png" alt="Ratio_BUBBLESgraph" width="300px"/>
 
 #### Detailed graphs for each GO category
 To satisfy the maximum number of users, individualized graphs by GO category are also created, regrouping the p-value and enrichment ratio information. 
 
 Example of detailed graphs:
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_BP_GOgraph.png" alt="BP_GOgraph" width="250px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_CC_GOgraph.png" alt="CC_GOgraph" width="250px"/>
-<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_MF_GOgraph.png" alt="MF_GOgraph" width="250px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_BP_GOgraph.png" alt="BP_GOgraph" width="200px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_CC_GOgraph.png" alt="CC_GOgraph" width="200px"/>
+<img src="https://github.com/asusete/askoR/blob/master/inst/extdata/WikiImgs/AC1vsAC2_MF_GOgraph.png" alt="MF_GOgraph" width="200px"/>
 
 ### Tabular outputs
 #### Global ouput
