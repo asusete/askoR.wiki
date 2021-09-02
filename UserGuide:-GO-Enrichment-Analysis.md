@@ -66,8 +66,7 @@ Example of one statistical table:
  GO:0003735 | structural constituent of ribosome | 135 | 51 | 31.31 | 0.000086 | 1.628873 | MF
  GO:0004812 | aminoacyl-tRNA ligase activity | 51 | 24 | 11.83 | 0.000150 | 2.028741 | MF
  GO:0019843 | rRNA binding | 23 | 13 | 5.33 | 0.000570 | 2.439024 | MF
- GO:0008061 | chitin binding | 44 | 20 | 10.20 | 0.000910 | 1.960784 | MF
- GO:0005524 | ATP binding | 866 | 236 | 200.84 | 0.001610 | 1.175065 | MF
+ | ... |
 
 Explications of some columns:
 
@@ -87,8 +86,6 @@ Example:
  Gene_002357 | phenylalanine-trna ligase beta subunit | 1 | 0 | 0 | 0 | 0 | 0 | 0 | -1 | -1 | 266.349500 | 210.51620 | 221.547300 | 254.519300 | 266.1183000 | 300.3326000 | GO:0000162 | tryptophan biosynthetic process | BP
  Gene_002384 | tyrosine-trna ligase | 1 | 0 | 0 | 0 | 0 | 0 | 0 | -1 | 0 | 64.172870 | 51.79736 | 51.085950 | 60.415040 | 71.3212400 | 61.5877900 | GO:0000162 | tryptophan biosynthetic process | BP
  Gene_003773 | tyrosyl-trna synthetase | 1 | 0 | 0 | 0 | 0 | 0 | 0 | -1 | -1 | 375.692400 | 300.71430 | 306.424000 | 333.957000 | 380.2730000 | 402.9832000 | GO:0000162 | tryptophan biosynthetic process | BP
- Gene_004459 | cupin fold family | -1 | -1 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 1.180845 | 2.82745 | 3.112128 | 1.872074 | 0.4449256 | 0.5620469 | GO:0000162 | tryptophan biosynthetic process | BP
- Gene_004665 | aspartate aminotransferase chloroplastic | 1 | 0 | 0 | 0 | 0 | 0 | 0 | -1 | -1 | 296.589600 | 250.43080 | 263.330700 | 287.633900 | 303.3745000 | 321.0846000 | GO:0000162 | tryptophan biosynthetic process | BP
-
+ | ... |
 
 
