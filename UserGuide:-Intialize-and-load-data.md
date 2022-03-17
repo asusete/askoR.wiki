@@ -122,8 +122,8 @@ You can see that two folders have been created in DEG_test:
   
  - **DataExplore:** will contain all images created by _filtering_, _normalization_ and _correlation_ functions.
  - **DEanalysis** with 3 sub-folder : <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1) **DEtables** will contain the results of the differential analysis for each contrast.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2) **DEimages** with all VD, MDA and heatmap plots. _(See [DE analysis section](https://github.com/asusete/askoR/wiki/UserGuide:-DE-analysis))_
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1) **DEtables** will contain the results of the differential analysis for each contrast.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2) **DEimages** with all VD, MDA and heatmap plots. _(See [DE analysis section](https://github.com/asusete/askoR/wiki/UserGuide:-DE-analysis))_<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3) **AskoTables** Same than DEtables but these files are in a format readable by Askomics.<br/> 
 
 Then the samples and conditions that have been loaded are displayed. These have been loaded into a structure called **"data"**. See some commands to display your data:
