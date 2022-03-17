@@ -86,11 +86,13 @@ It's time to load your data:
 data<-loadData(parameters)
 ##
 ## Created directories:
-##   ./DEG_test/ 
-##	 ./DEG_test/DataExplore/ 
-##	 ./DEG_test/DEanalysis/ 
-##   ./DEG_test/DEanalysis/Images/ 
-##   ./DEG_test/DEanalysis/AskoTables/ 
+##    ./DEG_test/ 
+##    ./DEG_test/DataExplore/ 
+##    ./DEG_test/NormCountsTables/ 
+##    ./DEG_test/DEanalysis/ 
+##    ./DEG_test/DEanalysis/DEimages/ 
+##    ./DEG_test/DEanalysis/DEtables/ 
+##    ./DEG_test/DEanalysis/AskoTables/ 
 ## 
 ## Samples:
 ##  [1] "AC1R1" "AC1R2" "AC1R3" "BC1R1" "BC1R2" "BC1R3" "AC2R1" "AC2R2" "AC2R3"
