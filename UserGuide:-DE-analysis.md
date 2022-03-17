@@ -71,9 +71,9 @@ For each contrast, you will find the number of over- or under-expressed genes. G
 Each file contain statistics tests results : 
 | gene | contrast | Project | Expression | Significance | PValue | logFC | FC | FDR | logCPM | LR | AC1_NormMeanCount | AC2_NormMeanCount | AC1_CPMnormMeanCount | AC2_CPMnormMeanCount | Description |
 |:-|:-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-|
-Gene_005121 | AC1vsAC2 | MyProject | AC1<AC2 | -1 | 2.12394632406578e-09 | -1.4665319003909 | 2.76356759511363 | 1.16721470239035e-05 | 2.94023616289828 | 35.8565331926586 | 53.6484144997702 | 149.24903963193 | 4.39899 | 12.237919 | phosphatidylserine decarboxylase subunit beta |
-Gene_008637 | AC1vsAC2 | MyProject | AC1<AC2 | -1 | 1.13910329040906e-09 | -1.26475188029785 | 2.40285881151432 | 1.16721470239035e-05 | 4.09890595971649 | 37.0709125212401 | 133.971909907072 | 322.829121681898 | 10.98525 | 26.4709 | intraflagellar ift172 |
-Gene_000377 | AC1vsAC2 | MyProject | AC1<AC2 | -1 | 4.97853316811632e-09 | -0.689973743331213 | 1.6132541573774 | 1.2884762208252e-05 | 7.80809430259914 | 34.1977950305579 | 1971.74564202918 | 3182.16333162284 | 161.6765 | 260.9267 | long-chain-fatty-acid-ligase acsbg2-like isoform x2 |
+Gene_005121 | AC1vsAC2 | TestProject| AC1<AC2 | -1 | 2.12394632406578e-09 | -1.4665319003909 | 2.76356759511363 | 1.16721470239035e-05 | 2.94023616289828 | 35.8565331926586 | 53.6484144997702 | 149.24903963193 | 4.39899 | 12.237919 | phosphatidylserine decarboxylase subunit beta |
+Gene_008637 | AC1vsAC2 | TestProject| AC1<AC2 | -1 | 1.13910329040906e-09 | -1.26475188029785 | 2.40285881151432 | 1.16721470239035e-05 | 4.09890595971649 | 37.0709125212401 | 133.971909907072 | 322.829121681898 | 10.98525 | 26.4709 | intraflagellar ift172 |
+Gene_000377 | AC1vsAC2 | TestProject| AC1<AC2 | -1 | 4.97853316811632e-09 | -0.689973743331213 | 1.6132541573774 | 1.2884762208252e-05 | 7.80809430259914 | 34.1977950305579 | 1971.74564202918 | 3182.16333162284 | 161.6765 | 260.9267 | long-chain-fatty-acid-ligase acsbg2-like isoform x2 |
 |**...** |
 
 
