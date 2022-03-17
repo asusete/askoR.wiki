@@ -3,8 +3,18 @@ _INRAE Centre Bretagne - Normandie, UMR 1349 iGEPP_
 <br/><br/>
 
 ## ABSTRACT
-**AskoR** is a pipeline for the analysis of gene expression data, using edgeR.
-Several steps are performed: data filters (cpm method), normalize this filtered data, look at the correlation of our data, run differential expression analysis, compare contrast, GO enrichment and co-expression.
+**RNAseq data analysis tool - AskoR**<br/>
+**AskoR** is an R pipeline for gene expression analysis from RNAseq data. It performs a complete and automatic transcriptomic analysis, through the articulation of well-known R packages (EdgeR, UpSetR, topGO, Coseq). <br/>
+It includes theses steps: 
+
+  - data filtering, 
+  - normalisation of filtered data, 
+  - descriptive analysis of data quality, 
+  - differential gene expression analysis, 
+  - enrichment in terms of "Gene Ontology", 
+  - clustering genes by co-expression profile. 
+
+This package is also enriched with multiple graphic representations.
 <br/><br/>
 
 **Table of contents:**
