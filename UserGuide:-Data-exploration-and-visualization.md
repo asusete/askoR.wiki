@@ -69,7 +69,7 @@ asko_norm<-GEnorm(asko_filt, asko_data, data, parameters)
 <br/><br/>
 
 Normalized data is saved in a structure called here : **asko_norm**. <br/>
-In the folder **DEG_test/DataExplore/**, you should find the images representing your data after normalization. Two files are automatically generated, in **DEG_test/NormCounts/** folder, because they will be used for co-expression analysis: _"DEG_test_CPMNormCounts.txt"_ and _"DEG_test_CPM_NormMeanCounts.txt"_.
+In the folder **DEG_test/DataExplore/**, you should find the images representing your data after normalization. Two files are automatically generated, in **DEG_test/NormCountsTables/** folder, because they will be used for co-expression analysis: _"DEG_test_CPM_NormCounts.txt"_ and _"DEG_test_CPM_NormMeanCounts.txt"_.
 
 ## Correlation
 Before proceeding with the computations for differential expression, it is possible to produce a plot showing the sample relations based on multidimensional scaling. The ideal being that the intergroup variability, representing the differences between the experimental conditions, is greater than the intragroup variability, which can represent the technical or biological variability.<br/><br/>
