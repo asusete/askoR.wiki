@@ -52,7 +52,7 @@ parameters$fileofcount = "CountsMatrix.txt"
 parameters$sample_file = "Samples_CountsMatrix.txt"  
 ```
 
-If you don't want to work on all your samples, it is not necessary to modify all your files to remove them. Indeed, you have the possibility to select or delete samples. To do this you can use one of the two following options:
+If you don't want to work on all your samples, it is not necessary to modify all your files to remove them. Indeed, you have to select or delete samples. To do this you can use one of the two following options:
 - ```parameters$rm_sample=c("sample1","sample2","sample3",...)``` to remove the samples you do not want to analyze.
 - ```parameters$select_sample=c("sample1","sample2","sample3",...)``` to select the samples you want to study.  
 
