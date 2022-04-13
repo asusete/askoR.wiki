@@ -1,4 +1,4 @@
-## Requirements: Libraries used by askoR.
+## Libraries used by askoR.
 ### CRAN Libraries
 
 ```
