@@ -15,7 +15,7 @@ parameters<-Asko_start()
 ```
 Don't forget to replace the paths to your working directory "setwd" (containing the **input** folder) and if you use the AskoR.R script, specify its path as well.
 <br/>
-All the generated files and images will be in a folder named by default **"AskoRanalysis"**, you can change this name and give a project name for your analysis: 
+All the generated files and images will be in a folder named by default **"AskoRanalysis"**, you can change this name and give a project name for your analysis (short and without space): 
 ```r
 # output directory name (default AskoRanalysis)
 parameters$analysis_name="DEG_test"
