@@ -1,5 +1,5 @@
 Susete Alves C., Kévin Gazengel, Fabrice Legeai<br/>
-_INRAE Centre Bretagne - Normandie, UMR 1349 iGEPP_
+_INRAE Centre Bretagne - Normandie, UMR 1349 IGEPP_
 <br/><br/>
 
 ## ABSTRACT
